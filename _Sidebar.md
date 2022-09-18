@@ -2,7 +2,7 @@
 
 * [Inicio](https://github.com/M4rtinOF/Wiki-Beasts-Monsters/wiki/Inicio)
 
-**Cosas Basicas**
+* **Cosas Basicas**
 
 [Como Iniciar](https://github.com/M4rtinOF/Wiki-Beasts-Monsters/wiki/Como-Iniciar)
 
