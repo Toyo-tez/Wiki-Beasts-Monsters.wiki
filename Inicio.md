@@ -1,1 +1,1 @@
-Bienvenido a la Wiki de Beasts&Monsters
+**Bienvenido a la Wiki de Beasts&Monsters**
